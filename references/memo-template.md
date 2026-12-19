@@ -1,60 +1,46 @@
 # Decision memo template
 
-Use these sections in this order. Adapt headings to the person, but don't drop a section without a reason. Tables where fields are uniform. Cite sources inline.
+The memo follows the hub's output shape, in this order. Concise brainstorm style: each substantive point is **claim → evidence (source, date) → implication → next test**. Tables where fields are uniform. Sign the memo `[<agent>, YYYY-MM-DD]`. The right-hand note says where each section is written back in a Notion-style hub.
 
-## 0. Header
-Title, date written, assumptions (stage, countries, horizon, hours/week for side projects), **the next hard deadline** with source, eligibility requirements in bold.
+## 0. Header *(→ thesis entry, top)*
+Title, signature, assumptions (stage, countries, horizon, income need, route openness, weights used), **the next hard deadline** with source, and hard blockers/eligibility in bold, phrased generically (no passport/visa specifics).
 
-## 1. Recommendation (the first screen)
-- The recommended niche in one sentence (method × domain × constraint) and the recommended route (academic PhD / industrial PhD / research job then PhD / startup research role).
-- The backup niche and route.
-- Why, in 3–5 bullets tied to evidence.
-- What would flip the decision (specific evidence or preferences).
-- The one thing to do this week.
+## 1. Niche in one sentence *(→ Career thesis: current thesis)*
+The recommended niche (method × domain × constraint) and route (academic PhD / industrial PhD / startup research or engineering role / founding). Then the backup in one sentence, and what evidence would flip them.
 
-## 2. Profile and candidates
-The user's assets and gaps, the candidate table from step 3, and the screen scores, briefly, so the user sees what was considered and dropped and why.
+## 2. Ranked hypotheses and scorecard *(→ Career thesis: candidates; Decision log)*
+- All candidates with screen scores (one line each), including rejects and why.
+- The full rubric for the top 2: weights, scores, one evidence line per cell, totals vs maximum, and the close-call note if within ~10%.
+- **Agent disagreements**: where this conclusion differs from earlier hub entries, show both side by side with reasons. Don't average.
 
-## 3. Scorecard
-The full rubric for the top 2, with weights, scores, and one line of evidence per cell.
+## 3. Why now *(→ thesis entry)*
+Market timing (funding, hiring, regulation, demand) and research timing (new benchmarks, open problems, venues), each claim → evidence → implication.
 
-## 4. Frontier map (recommended niche; short version for the backup)
-Key papers (table: paper, venue/date, what it did, why it matters), surveys/benchmarks/datasets, open problems (with whether they're still open as of the last 12–24 months), venues and workshops with next deadlines.
+## 4. PhD angle *(→ PhD / research proposals, in the page's template)*
+- Proposal sketch: working title, question, gap in the literature (cite papers), method sketch, first small study (publishable at a named workshop), expected contribution, startups that would care.
+- Labs and supervisors: table (PI, institution, recent relevant paper, taking students? evidence, industry links, priority).
+- Funding route: programmes, positions, industrial PhD, fellowships, with deadlines and pay.
+- Kill criteria for the PhD route.
 
-## 5. Draft research proposal
-Shaped to the target programme's format if known (angle D), else about 1,000–1,500 words:
-- Working title
-- Problem and motivation (including the industry problem it serves, with named companies)
-- Background and gap (cite the frontier map)
-- 2–3 research questions; for each, who in industry cares about the answer and why
-- Methods and data (including public datasets/APIs/OSS from angle C/F)
-- First study (6–12 months, small, doable, publishable at a named workshop)
-- Expected contributions; risks and fallbacks
-- Rough 3–4 year outline
-Mark it clearly as a draft for supervisors to react to.
+## 5. Industry angle *(→ Industry startups alignment, one entry per company)*
+- Startups/labs table: company, what it builds, why it needs the niche, roles matching (exact titles), skills repeated across postings, location/remote/visa, strength evidence (funding, customers, growth), sources.
+- **Proof they pay**: posted pay ranges or official salary data for those roles, with dates.
+- How to engage: internship, thesis with the company, industrial PhD, OSS contribution, direct application.
 
-## 6. Supervisors and labs
-Table: PI, institution, why a fit (recent papers), taking students? (evidence), industry links, route (programme/position), priority. Then a short outreach email draft (subject, 120–180 words, referencing one of their papers and the first study) and the order to contact them in.
+## 6. Course alignment *(→ Course alignment table: Course | Verdict | Thesis link | Agent / date)*
+Every relevant course: take / skip / self-study, the niche skill it builds, when it's offered, registration window. External resources for gaps (verified, hours, which parts). Thesis topic plan.
 
-## 7. Startups and industry
-Table: company, what it builds, why it needs the niche, strength evidence (funding/investors/customers/technical depth), open roles or collaboration path, location/remote, risks. Then how to engage: internship, thesis with the company, industrial PhD, OSS contribution, research-engineer role.
+## 7. 90-day proof project *(→ thesis entry)*
+What it reproduces or mirrors (paper or startup problem), milestones at roughly days 30/60/90, the public artefact it ends in (repo + write-up, workshop submission, merged PR, talk), and which supervisors/startups it's aimed at. Name one networking/presentation moment inside the 90 days.
 
-## 8. Routes, funding and deadlines
-Compare routes (table: route, length, pay, pros, cons, fit for this user). Then a dated list of applications, fellowships and calls for the next 12–18 months.
+## 8. Risks and kill criteria *(→ thesis entry; Decision log)*
+Risks (opportunity cost, funding, supervisor fit, startup volatility, hype, mobility). Dated kill criteria: "by <date>, if <testable signal>, switch to the backup".
 
-## 9. Course plan
-Per study period: courses to take (from the user's catalog, with the skill each builds), what to drop or deprioritise and why, external resources for gaps (named, verified, hours, which parts), and the thesis topic plan.
+## 9. Open questions for the user (max 3) *(→ where the hub keeps them, else end of thesis entry)*
+Only questions research can't answer and whose answer would change the recommendation.
 
-## 10. Proof-of-niche portfolio
-- ⭐ **Flagship** (3–6 months): reproduce-and-extend a key paper in the niche's constraint, with milestones and the public artefact it ends in (repo + write-up, workshop submission).
-- 1–3 smaller items, each tied to a signal (merged PR in a startup's OSS repo, benchmark entry, summer school, technical blog post).
+## 10. Decisions *(→ Decision log)*
+Each: decision, reason, what would change it.
 
-## 11. Timeline and decision checkpoints
-| Month | Courses | Build / publish | Apply / contact | Decide |
-Include 2–4 checkpoints with **kill criteria** ("by March: if no supervisor replies positively and the reproduction fails to match within 20%, switch to the backup").
-
-## 12. Risks and honest trade-offs
-Opportunity cost, funding, supervisor fit, startup volatility, hype risk, visa/eligibility.
-
-## Sources
-Key sources grouped by angle.
+## Sources *(→ one Research inputs row per key source)*
+Grouped by angle, with dates.
