@@ -4,6 +4,12 @@ A Claude Code skill for choosing and building a research niche. It profiles you,
 
 Sister skill of [role-zero-to-hero](https://github.com/knhdixh/role-zero-to-hero), which turns one job posting into a study plan.
 
+## Install
+
+```bash
+git clone git@github.com:knhdixh/research-career-compass.git ~/.claude/skills/research-career-compass
+```
+
 ## Use
 
 In Claude Code, type `/research-career-compass` and describe your background, interests and constraints, or just ask "help me pick a PhD niche that startups care about".
