@@ -15,7 +15,7 @@ This skill is **agent-agnostic**. It's used by different agents (Claude Code, Co
 
 ## What a niche is here
 
-A niche is a **method × domain × constraint** intersection that names a real open problem, e.g. "policy verification × infrastructure-as-code pipelines × multi-tenant CI" or "runtime assurance × drone flight control × learned perception in the loop" (format examples only). A field ("DevOps", "security", "drones") or a go-to-market idea ("a Finland-labelled startup") is not a niche; it's a seed or a constraint. A good niche has research depth, industry pull, scarcity for this person, reachability, and durability (see [references/scoring.md](references/scoring.md)).
+A niche is a **method × domain × constraint** intersection that names a real open problem, e.g. "policy verification × infrastructure-as-code pipelines × multi-tenant CI" or "least-privilege enforcement × AI agents with cloud credentials × CI/CD tokens" (format examples only). A field ("DevOps", "security", "machine learning") or a go-to-market idea ("a Finland-labelled startup") is not a niche; it's a seed or a constraint. A good niche has research depth, industry pull, scarcity for this person, reachability, and durability (see [references/scoring.md](references/scoring.md)).
 
 ## Process
 
@@ -58,16 +58,17 @@ Write down today's date. For the target countries and horizon, find PhD applicat
 ### 3. Seeds → candidate niches
 
 1. **Profile** in a few lines: assets (skills, domain knowledge, languages, access to a lab, company, dataset or customers), gaps, likes, don't-wants.
-2. **Decompose each seed** into its parts: methods (what you do: verification, anomaly detection, sensor fusion, policy-as-code…), domains (where: CI/CD, cloud infra, flight controllers, fleet telemetry…), and constraints (what makes it hard or local: low power, intermittent links, regulation, adversaries, a country's market or funding). Treat market/geography seeds (e.g. "Finland") as constraints or routes, not niches.
+2. **Decompose each seed** into its parts: methods (what you do: verification, anomaly detection, attestation, policy-as-code…), domains (where: CI/CD, cloud infra, GPU clusters, observability data…), and constraints (what makes it hard or local: cost, latency, multi-tenancy, regulation, adversaries, a country's market or funding). Treat market/geography seeds (e.g. "Finland") as constraints or routes, not niches.
 3. **Cross the parts** into **4–6 candidates**, each a method × domain × constraint. Rules:
    - Reject any candidate that is one word, a whole field, or missing one of the three parts. List rejects briefly with the reason.
-   - At least **one candidate combines two of the user's assets** (e.g. security × cloud infra, flight control × verification).
+   - At least **one candidate combines two of the user's assets** (e.g. security × cloud infra, DevOps × ML systems).
    - At least one **safe** candidate (clear path, more competition) and one **contrarian** candidate (less crowded, more uncertain).
-   - Respect don't-wants.
+   - Respect don't-wants, and drop any seed the user says they have no background or interest in.
+   - Prefer candidates whose core skills are **wanted in both research and startup postings**; name those skills in the table.
 4. Write the table to `research_notes/<slug>/00-candidates.md` in the working directory:
 
-| # | Seeds used | Niche (method × domain × constraint) | Why this person has a head start | Guess: open problem | Guess: who pays | Safe / contrarian | Main risk |
-|---|---|---|---|---|---|---|---|
+| # | Seeds used | Niche (method × domain × constraint) | Why this person has a head start | Skills it builds that both research and startups want | Guess: open problem | Guess: who pays | Safe / contrarian | Main risk |
+|---|---|---|---|---|---|---|---|---|
 
 Guesses are labelled as guesses; the screen tests them.
 

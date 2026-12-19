@@ -6,6 +6,7 @@ Check every item against the draft memo and the planned hub writes. Fix failures
 - [ ] Every candidate is a method × domain × constraint; one-word or whole-field candidates were rejected with a reason.
 - [ ] Field-level seeds were decomposed (methods / domains / constraints) before crossing; geography/market seeds were used as constraints or routes.
 - [ ] At least one candidate combines two of the user's assets; at least one safe and one contrarian candidate.
+- [ ] Each candidate names the skills it builds that both research groups and startups ask for; seeds the user dropped are gone.
 - [ ] Swap in another student from the same field: if the memo still reads fine, the head-start analysis and proposal are too generic.
 
 **Evidence**
